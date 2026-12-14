@@ -17,7 +17,7 @@
     "css-loader": "^7.1.5",
     "file-loader": "^6.2.0",
     "mini-css-extract-plugin": "^2.10.2",
-    "npm-check-updates": "23.1.0",
+    "npm-check-updates": "23.1.1",
     "package-lock-sanitizer": "^1.0.4",
     "postcss-loader": "^8.2.1",
     "prettier": "3.9.9",
