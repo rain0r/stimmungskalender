@@ -21,7 +21,7 @@
     "package-lock-sanitizer": "^1.0.4",
     "postcss-loader": "^8.2.1",
     "prettier": "3.9.9",
-    "sass": "^1.105.1",
+    "sass": "^2.2.0",
     "sass-loader": "^17.0.1",
     "style-loader": "^4.0.0",
     "webpack": "^5.113.0",
